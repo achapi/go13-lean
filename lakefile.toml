@@ -1,0 +1,14 @@
+name = "FourColor"
+version = "0.1.0"
+defaultTargets = ["Go13"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "FourColor"
+
+[[lean_lib]]
+name = "Go13"
+globs = ["Go13","Data","Board","Upper","White","Local","Black","Eyes","Packing","Count","Model","RimLabels","Cert","Case4","Case5","Case6","Case7","Case8","Case9","Case10","Case11","Case12","Split","Masks","Project","Grid13","Stencil","Regions","BoardEuler","Balance","Boundary","Accounting","Cycles","VacantGraph","Branches","BranchCount","Contacts","GroupCounts","BoardStats","EyeOwners","EyeCapacity","EyeBudget","ClauseTools","LabelRows","RootRows","Assign","Formulas","OrbitChoice","RotateBoard","LexRows","PatternRows","MinorData","MinorProof","FileSlices","Restore","Counter","Networks","Prices","PriceTerms","PriceProof","Star","Weights","Fill","CompleteSAT","Seats","Angles","Double","Shapes","Separation","Shared","Straight","SharedCounts","RimSeparation","Gaps","RimOrder","RimBound","Marks","Third","Slots","Fringe","ThirdCost","MarkSplit","PatternChoice","EdgePay","Routing","PointPay","Reserve","RimGrant","RimPayment","Sweep","Directions","WireMerge","SweepSum","RimTax","TaxSum","LocalNet","MarkAim","Demand","Interior","Frames","EdgeEye","EdgePattern","InteriorPaid"]
